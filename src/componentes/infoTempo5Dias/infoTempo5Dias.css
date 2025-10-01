@@ -1,0 +1,56 @@
+
+.tempoConteiner{
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+
+    h3{
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+    }
+}
+
+.listaDias{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.listaItem{
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.dia{
+    text-transform: capitalize;
+    font-size: 1.1rem;
+}
+
+.desc{
+    text-transform: capitalize;
+}
+
+@media (max-width: 580px){
+
+    .tempoConteiner{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 20px 0;
+    }
+
+    .listaDias{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .box, .listaItem{
+        width: 100%;
+    }
+}

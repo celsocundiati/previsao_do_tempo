@@ -1,0 +1,43 @@
+.conteiner {
+    max-width: 1000px;
+    padding: 20px;
+    margin: 0 auto;
+    text-align: center;
+    transition: .5s;
+}
+
+h1{
+    font-size: 3rem;
+    color: #fff;
+}
+
+input{
+    padding: 10px;
+    border-radius: 20px 0 0 20px;
+    border: none;
+    width: 70%;
+    outline: none;
+    margin-top: 30px;
+    font-size: 1.1em;
+}
+
+button{
+    background-color: #ff9800;
+    border: none;
+    padding: 10px;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: .2s;
+}
+
+button:hover{
+    background-color: #ea8015;
+}
+
+.fraseAlerta{
+    font-size: 1.1rem;
+    color: #333;
+}
