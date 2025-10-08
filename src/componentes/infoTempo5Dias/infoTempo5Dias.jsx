@@ -37,7 +37,7 @@ function Infotempo5dias({ tempo5Dias }) {
                             <p className="dia">{convertData(forecast)}</p>
                             <img src={`http://openweathermap.org/img/wn/${forecast.weather[0].icon}.png`} alt="Ícone do tempo" />
                             <p className="desc">{forecast.weather[0].description}</p>
-                            <p className="#">{Math.round(forecast.main.temp_min)}°C min / {Math.round(forecast.main.temp_min)}°C max</p>
+                            <p className="#">{Math.round(forecast.main.temp_min)}°C min / {Math.round(forecast.main.temp_max)}°C max</p>
                         </div> 
                 
                     </div>
